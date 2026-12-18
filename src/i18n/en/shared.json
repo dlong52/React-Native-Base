@@ -1,0 +1,104 @@
+{
+  "common": {
+    "loading": "Loading...",
+    "cancel": "Cancel",
+    "confirm": "Confirm",
+    "success": "Success",
+    "error": "Error",
+    "retry": "Try again"
+  },
+  "auth": {
+    "sessionExpired": "Your session has expired. Please log in again."
+  },
+  "login": {
+    "title": "Welcome back",
+    "subtitle": "Sign in to your account to continue",
+    "footer": "React Native base · Expo + TypeScript",
+    "fields": {
+      "username": {
+        "label": "Username",
+        "placeholder": "Enter your username"
+      },
+      "password": {
+        "label": "Password",
+        "placeholder": "Enter your password"
+      }
+    },
+    "validation": {
+      "usernameRequired": "Username is required",
+      "passwordRequired": "Password is required"
+    },
+    "buttons": {
+      "login": "Login"
+    },
+    "messages": {
+      "loginSuccess": "Logged in successfully"
+    }
+  },
+  "tabs": {
+    "home": "Home",
+    "profile": "Profile"
+  },
+  "home": {
+    "title": "Home",
+    "greeting": "Hello, {{name}}",
+    "greetingSubtitle": "Welcome to the React Native base template",
+    "guest": "there",
+    "featuresTitle": "What's included",
+    "features": {
+      "auth": {
+        "title": "Authentication",
+        "description": "JWT auth with SecureStore and automatic 401 handling."
+      },
+      "data": {
+        "title": "Data fetching",
+        "description": "Axios service layer with TanStack Query hooks."
+      },
+      "state": {
+        "title": "Global state",
+        "description": "Lightweight key-value store powered by Zustand."
+      },
+      "i18n": {
+        "title": "Multi-language",
+        "description": "i18next with English and Vietnamese out of the box."
+      }
+    },
+    "zustand": {
+      "title": "Zustand demo",
+      "description": "This counter lives in the global Zustand store and is shared across screens.",
+      "increment": "Increment",
+      "reset": "Reset"
+    }
+  },
+  "profile": {
+    "title": "Profile",
+    "account": "Account",
+    "appearance": {
+      "title": "Appearance",
+      "description": "Choose how the app looks on your device.",
+      "light": "Light",
+      "dark": "Dark",
+      "system": "System"
+    },
+    "language": {
+      "title": "Language",
+      "description": "Select your preferred language."
+    },
+    "about": {
+      "title": "About",
+      "version": "Version {{version}}"
+    },
+    "logout": "Log out",
+    "logoutConfirmTitle": "Log out",
+    "logoutConfirmMessage": "Are you sure you want to log out of your account?"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "description": "The screen you are looking for doesn't exist or has been moved.",
+    "backHome": "Back to home"
+  },
+  "errors": {
+    "title": "Something went wrong",
+    "retry": "Try again"
+  }
+}

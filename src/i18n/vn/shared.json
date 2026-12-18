@@ -1,0 +1,104 @@
+{
+  "common": {
+    "loading": "Đang tải...",
+    "cancel": "Hủy",
+    "confirm": "Xác nhận",
+    "success": "Thành công",
+    "error": "Lỗi",
+    "retry": "Thử lại"
+  },
+  "auth": {
+    "sessionExpired": "Phiên đăng nhập đã hết hạn. Vui lòng đăng nhập lại."
+  },
+  "login": {
+    "title": "Chào mừng trở lại",
+    "subtitle": "Đăng nhập vào tài khoản của bạn để tiếp tục",
+    "footer": "React Native base · Expo + TypeScript",
+    "fields": {
+      "username": {
+        "label": "Tên đăng nhập",
+        "placeholder": "Nhập tên đăng nhập của bạn"
+      },
+      "password": {
+        "label": "Mật khẩu",
+        "placeholder": "Nhập mật khẩu của bạn"
+      }
+    },
+    "validation": {
+      "usernameRequired": "Tên đăng nhập là bắt buộc",
+      "passwordRequired": "Mật khẩu là bắt buộc"
+    },
+    "buttons": {
+      "login": "Đăng nhập"
+    },
+    "messages": {
+      "loginSuccess": "Đăng nhập thành công"
+    }
+  },
+  "tabs": {
+    "home": "Trang chủ",
+    "profile": "Hồ sơ"
+  },
+  "home": {
+    "title": "Trang chủ",
+    "greeting": "Xin chào, {{name}}",
+    "greetingSubtitle": "Chào mừng đến với base React Native",
+    "guest": "bạn",
+    "featuresTitle": "Tính năng có sẵn",
+    "features": {
+      "auth": {
+        "title": "Xác thực",
+        "description": "Đăng nhập JWT với SecureStore và tự động xử lý lỗi 401."
+      },
+      "data": {
+        "title": "Gọi API",
+        "description": "Tầng service Axios kết hợp hook TanStack Query."
+      },
+      "state": {
+        "title": "State toàn cục",
+        "description": "Store key-value gọn nhẹ sử dụng Zustand."
+      },
+      "i18n": {
+        "title": "Đa ngôn ngữ",
+        "description": "i18next với tiếng Anh và tiếng Việt có sẵn."
+      }
+    },
+    "zustand": {
+      "title": "Demo Zustand",
+      "description": "Bộ đếm này được lưu trong store Zustand toàn cục và dùng chung giữa các màn hình.",
+      "increment": "Tăng",
+      "reset": "Đặt lại"
+    }
+  },
+  "profile": {
+    "title": "Hồ sơ",
+    "account": "Tài khoản",
+    "appearance": {
+      "title": "Giao diện",
+      "description": "Chọn cách ứng dụng hiển thị trên thiết bị của bạn.",
+      "light": "Sáng",
+      "dark": "Tối",
+      "system": "Hệ thống"
+    },
+    "language": {
+      "title": "Ngôn ngữ",
+      "description": "Chọn ngôn ngữ bạn muốn sử dụng."
+    },
+    "about": {
+      "title": "Thông tin",
+      "version": "Phiên bản {{version}}"
+    },
+    "logout": "Đăng xuất",
+    "logoutConfirmTitle": "Đăng xuất",
+    "logoutConfirmMessage": "Bạn có chắc muốn đăng xuất khỏi tài khoản không?"
+  },
+  "notFound": {
+    "title": "Không tìm thấy trang",
+    "description": "Màn hình bạn tìm kiếm không tồn tại hoặc đã được di chuyển.",
+    "backHome": "Về trang chủ"
+  },
+  "errors": {
+    "title": "Đã xảy ra lỗi",
+    "retry": "Thử lại"
+  }
+}
